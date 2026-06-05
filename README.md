@@ -55,8 +55,6 @@ Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
    ```
 
 ## 📬 Contact
-- **Email**: likhithram06@gmail.com
-- **Phone**: +91 9700238000
 - **GitHub**: [@likhithram06-cyber](https://github.com/likhithram06-cyber)
 
 ---
